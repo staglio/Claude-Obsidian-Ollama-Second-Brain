@@ -1,0 +1,102 @@
+{
+ "notes": {
+  "csv-delimiter-ambiguity": {
+   "status": "new"
+  },
+  "silent-null-on-format-mismatch": {
+   "status": "new"
+  },
+  "staging-table-as-text": {
+   "status": "new"
+  },
+  "transformations-change-data-shape": {
+   "status": "new"
+  },
+  "validate-before-cast": {
+   "status": "new"
+  },
+  "class-imbalance": {
+   "status": "new"
+  },
+  "gridsearchcv-tuning": {
+   "status": "new"
+  },
+  "precision-vs-recall": {
+   "status": "new"
+  },
+  "realistic-target-framing": {
+   "status": "new"
+  },
+  "sklearn-pipeline-columntransformer": {
+   "status": "new"
+  },
+  "stratified-k-fold": {
+   "status": "new"
+  },
+  "chart-choice-and-formatting": {
+   "status": "new"
+  },
+  "dax-divide-vs-slash": {
+   "status": "new"
+  },
+  "atomic-notes": {
+   "status": "new"
+  },
+  "flag-dont-fix": {
+   "status": "new"
+  },
+  "link-to-old-notes": {
+   "status": "new"
+  },
+  "rules-file-is-the-product": {
+   "status": "new"
+  },
+  "case-when-bucketing": {
+   "status": "new"
+  },
+  "count-distinct-vs-count": {
+   "status": "new"
+  },
+  "cte-for-two-step-comparison": {
+   "status": "new"
+  },
+  "views-as-bi-interface": {
+   "status": "new"
+  },
+  "association-vs-causation": {
+   "status": "new"
+  },
+  "categorical-predictor-dummies": {
+   "status": "new"
+  },
+  "define-metrics-precisely": {
+   "status": "new"
+  },
+  "p-value-significance": {
+   "status": "new"
+  },
+  "r-squared": {
+   "status": "new"
+  },
+  "simple-vs-multiple-regression": {
+   "status": "new"
+  },
+  "weighted-vs-unweighted-benchmark": {
+   "status": "new"
+  }
+ },
+ "projects": {
+  "obsidian-second-brain": {
+   "status": "done"
+  },
+  "rain-prediction": {
+   "status": "done"
+  },
+  "student-performance-analysis": {
+   "status": "done"
+  },
+  "superstore-sql-powerbi": {
+   "status": "done"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(rm:*)",
+      "Bash(rmdir:*)",
+      "PowerShell(Remove-Item:*)",
+      "PowerShell(del:*)",
+      "PowerShell(rd:*)",
+      "Read(./book/**)",
+      "Edit(./book/**)"
+    ]
+  }
+}

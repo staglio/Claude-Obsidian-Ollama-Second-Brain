@@ -1,0 +1,23 @@
+# Private: never published
+/profile/
+
+# Inbox and processed originals (keep only the folder READMEs)
+raw/*
+!raw/_README.md
+archive/*
+!archive/_README.md
+
+# Run reports
+output/log/
+output/compass/
+
+# Obsidian per-device state
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Local Claude settings and OS/Python junk
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
